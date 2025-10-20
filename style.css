@@ -1,0 +1,173 @@
+@font-face {
+    font-family: space;
+    src: url(./space\ age.ttf);
+}
+@font-face {
+    font-family: aveng;
+    src: url(./AVENGEANCE\ HEROIC\ AVENGER.otf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: aveng;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+#main{
+    width: 100%;
+    background-color: black;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    padding-top: 30px;
+}
+h1{
+    font-family: aveng;
+    color: white;
+    font-size: 80px;
+}
+#cards{
+    padding-left: 40px;
+    padding-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+.card{
+    margin-top: 30px;
+    height: 350px;
+    width: 300px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 0px 15px rgb(76, 76, 76);
+}
+img{
+    height: 350px;
+    width: 300px;
+    object-fit: cover;
+    object-position: top;
+    
+}
+.bottom{
+    height: 80%;
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: left;
+    gap: 10px;
+    padding: 15px;
+    transition: all ease 0.3s;
+    /* text-shadow: 0px 0px 3px rgb(133, 133, 133); */
+    font-size: 13px;
+    font-family: 'Courier New', Courier, monospace;
+    letter-spacing: 1px;
+    word-spacing: 4px;
+}
+.bottom h2{
+    letter-spacing: 2px;
+}
+#card1 .bottom{
+    background: linear-gradient(transparent,rgba(118, 0, 0, 0.567));
+}
+#card1 button{
+    background-color: red;
+}
+#card1 button:hover{
+    background-color: rgb(162, 0, 0);
+}
+#card2 button{
+    background-color: blue;
+}
+#card2 button:hover{
+    background-color: rgb(0, 0, 128);
+}
+#card3 .bottom{
+    background:linear-gradient(transparent, rgba(44, 5, 114, 0.778));
+}
+#card3 button{
+    background-color: rgb(88, 0, 136);
+}
+#card3 button:hover{
+    background-color: rgb(50, 0, 78);
+}
+#card2 .bottom{
+    background: linear-gradient(transparent,rgba(0, 22, 118, 0.562));
+}
+.card:hover .bottom{
+    transform: translateY(-100%);
+}
+#card4 .bottom{
+    background: linear-gradient(transparent,rgba(146, 72, 11, 0.578));
+}
+#card4 button{
+    background-color: rgb(255, 123, 0);
+}
+#card4 button:hover{
+    background-color: rgb(160, 77, 0);
+}
+#card5 .bottom{
+    background: linear-gradient(transparent,rgba(95, 10, 10, 0.826));
+}
+#card5 button{
+    background-color: rgb(129, 0, 0);
+}
+#card5 button:hover{
+    background-color: rgb(72, 0, 0);
+}
+#card6 .bottom{
+    background: linear-gradient(transparent,rgba(9, 111, 9, 0.596));
+}
+#card6 button{
+    background-color: rgb(0, 113, 0);
+}
+#card6 button:hover{
+    background-color: rgb(0, 65, 0);
+}
+#card7 .bottom{
+    background: linear-gradient(transparent,rgb(90, 14, 135));
+}
+#card7 button{
+    background-color: rgb(68, 0, 108);
+}
+#card7 button:hover{
+    background-color: rgb(43, 0, 68);
+}
+#card8 .bottom{
+    background: linear-gradient(transparent,rgba(16, 158, 16, 0.748));
+}
+#card8 button{
+    background-color: rgb(36, 164, 36);
+}
+#card8 button:hover{
+    background-color: rgb(20, 88, 20);
+}
+button{
+    border: none;
+    transition: all ease 0.2s;
+    color: white;
+    font-size: 13px;
+    font-weight: 700px;
+    padding: 7px 15px;
+    width: 40%;
+    transform: translateX(70%);
+    border-radius: 30px;
+    letter-spacing: 1px;
+    word-spacing: 4px;
+    cursor: pointer;
+}
+button:hover{
+   box-shadow: 0px 0px 10px rgb(58, 0, 0);
+}
+#card3 img , #card4 img,#card5 img,#card6 img{
+    object-fit: cover;
+    object-position: center;
+}
